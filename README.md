@@ -1,2 +1,7 @@
 # CS-250
 SDLC
+Understanding user needs starts with listening, asking questions, and identifying what users want to accomplish. I can turn those needs into requirements that guide how I design, build, and test a program. Creating user stories helps me describe a feature from the user’s perspective and explain why it matters. Breaking larger requirements into smaller stories also makes the work easier to prioritize. Acceptance criteria give the team a clear way to determine whether a feature meets the user’s expectations.
+
+My approach to developing programs is to break a problem into manageable tasks, plan a solution, and test throughout development. I want to incorporate Agile practices such as short sprints, backlog refinement, sprint reviews, and retrospectives into my future work. These practices would help me make steady progress, gather feedback, and adjust when requirements change. As someone interested in game development, I see value in building a working version early so users can test features and help shape future improvements.
+
+Being a good team member in software development means being dependable, communicating clearly, and staying open to feedback. It also means asking for help when needed and sharing challenges early so they do not delay the team’s progress. I should contribute to discussions, respect different perspectives, and support teammates when problems arise. A successful team shares responsibility for delivering software that meets user needs.
